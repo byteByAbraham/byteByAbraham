@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hola, soy Abraham García 👋
 
-<!--
-**byteByAbraham/byteByAbraham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Desarrollo y Gestión de Software** (UT Cancún). Me enfoco en desarrollo backend, bases de datos y APIs.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologías principales
+- **Backend:** Python (FastAPI), Node.js (Express / NestJS), TypeScript
+- **Frontend:** React, Next.js, HTML/CSS
+- **Bases de datos: ** MySQL, SQL Server
+- **Otros: ** Unity (C#), Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Proyectos destacados
+- **[studyRag_backend](https://github.com/byteByAbraham/studyRag_backend)** — Backend desarrollado con FastAPI.
+- **[studyRag_frontend](https://github.com/byteByAbraham/studyRag_frontend)** — Frontend desarrollado con Next.js 14.
+- **BackBSControl** — Nuevo backend de BSControl (TypeScript).
+- **Fitlife** — Aplicación web orientada a fitness y bienestar.
