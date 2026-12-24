@@ -9,7 +9,7 @@ Estudiante de **Ingeniería en Desarrollo y Gestión de Software** (UT Cancún).
 - **Otros: ** Unity (C#), Git/GitHub
 
 ## Proyectos destacados
-- **[studyRag_backend](https://github.com/byteByAbraham/studyRag_backend)** — Backend desarrollado con FastAPI.
-- **[studyRag_frontend](https://github.com/byteByAbraham/studyRag_frontend)** — Frontend desarrollado con Next.js 14.
+- **studyRag_backend** — Backend desarrollado con FastAPI.
+- **studyRag_frontend** — Frontend desarrollado con Next.js 14.
 - **BackBSControl** — Nuevo backend de BSControl (TypeScript).
 - **Fitlife** — Aplicación web orientada a fitness y bienestar.
